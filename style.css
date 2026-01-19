@@ -31,6 +31,21 @@ input, textarea {
     border-radius: 5px;
 }
 
+.gender-group {
+    margin-top: 5px;
+}
+
+.gender-group label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+.gender-group input {
+    width: auto;
+    margin-right: 5px;
+}
+
 textarea {
     height: 100px;
     resize: none;
